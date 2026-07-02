@@ -1,6 +1,7 @@
 package github_link;
 
 public class Push {
-	
-	System.out.printIn("Push  to github for demo  purpose")
+	public  static void main(String[] args) {
+	System.out.println("Push  to github for demo  purpose");
+}
 }
